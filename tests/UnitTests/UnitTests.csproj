@@ -20,10 +20,10 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\DCA_Padel_Club.Core.Application\DCA_Padel_Club.Core.Application.csproj" />
-      <ProjectReference Include="..\DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj" />
-      <ProjectReference Include="..\DCA_Padel_Club.Core.Tools.OperationResult\DCA_Padel_Club.Core.Tools.OperationResult.csproj" />
-      <ProjectReference Include="..\src\Core\Tools\DCA_Padel_Club.Core.Tools.ObjectMapper\DCA_Padel_Club.Core.Tools.ObjectMapper.csproj" />
+      <ProjectReference Include="..\..\src\Core\DCA_Padel_Club.Core.Application\DCA_Padel_Club.Core.Application.csproj" />
+      <ProjectReference Include="..\..\src\Core\DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj" />
+      <ProjectReference Include="..\..\src\Core\Tools\DCA_Padel_Club.Core.Tools.OperationResult\DCA_Padel_Club.Core.Tools.OperationResult.csproj" />
+      <ProjectReference Include="..\..\src\Core\Tools\DCA_Padel_Club.Core.Tools.ObjectMapper\DCA_Padel_Club.Core.Tools.ObjectMapper.csproj" />
     </ItemGroup>
 
     <ItemGroup>
