@@ -1,4 +1,4 @@
-
+﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{AC323794-5123-4263-B5DC-1A316206391E}"
 	ProjectSection(SolutionItems) = preProject
@@ -13,23 +13,23 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{83524940-5
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tools", "Tools", "{4552E196-F453-4B49-80D9-419246608012}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Tools.OperationResult", "DCA_Padel_Club.Core.Tools.OperationResult\DCA_Padel_Club.Core.Tools.OperationResult.csproj", "{C8D5D06A-0F8D-488C-A6B9-B7850A80DA19}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Tools.OperationResult", "src\Core\Tools\DCA_Padel_Club.Core.Tools.OperationResult\DCA_Padel_Club.Core.Tools.OperationResult.csproj", "{C8D5D06A-0F8D-488C-A6B9-B7850A80DA19}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{651A393F-9157-49EF-B534-92105D51207D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTests", "UnitTests\UnitTests.csproj", "{1283EBC0-B62A-493A-AC47-137D305FBF46}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTests", "tests\UnitTests\UnitTests.csproj", "{1283EBC0-B62A-493A-AC47-137D305FBF46}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Domain", "DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj", "{C655B56C-B268-4B0A-A861-996BCE21859C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Domain", "src\Core\DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj", "{C655B56C-B268-4B0A-A861-996BCE21859C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Application", "DCA_Padel_Club.Core.Application\DCA_Padel_Club.Core.Application.csproj", "{4BB08AD9-6E8D-413D-A68F-A2078F236E56}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.Application", "src\Core\DCA_Padel_Club.Core.Application\DCA_Padel_Club.Core.Application.csproj", "{4BB08AD9-6E8D-413D-A68F-A2078F236E56}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D3B970E4-8AC9-4173-905A-F7A3D458D384}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Infrastructure.EfcDomainModelPersistence", "src\Infrastructure\DCA_Padel_Club.Infrastructure.EfcDomainModelPersistence\DCA_Padel_Club.Infrastructure.EfcDomainModelPersistence.csproj", "{94885FD8-9C0E-4481-934B-0AB5F377C764}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegrationTests", "IntegrationTests\IntegrationTests.csproj", "{0A942625-5F06-4446-9834-FEB2DDFAA855}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegrationTests", "tests\IntegrationTests\IntegrationTests.csproj", "{0A942625-5F06-4446-9834-FEB2DDFAA855}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.QueryContracts", "src\DCA_Padel_Club.Core.QueryContracts\DCA_Padel_Club.Core.QueryContracts.csproj", "{BA7C1BDF-F9A7-41AF-8036-1250E00C44C4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Core.QueryContracts", "src\Core\DCA_Padel_Club.Core.QueryContracts\DCA_Padel_Club.Core.QueryContracts.csproj", "{BA7C1BDF-F9A7-41AF-8036-1250E00C44C4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DCA_Padel_Club.Infrastructure.EfcQueries", "src\Infrastructure\DCA_Padel_Club.Infrastructure.EfcQueries\DCA_Padel_Club.Infrastructure.EfcQueries.csproj", "{E9D5A347-C822-47BC-880B-C323DF451F49}"
 EndProject

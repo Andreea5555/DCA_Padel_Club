@@ -13,7 +13,7 @@
     </ItemGroup>
     
     <ItemGroup>
-        <ProjectReference Include="..\..\..\DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj"/>
+        <ProjectReference Include="..\..\Core\DCA_Padel_Club.Core.Domain\DCA_Padel_Club.Core.Domain.csproj"/>
     </ItemGroup>
 
 </Project>
